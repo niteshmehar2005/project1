@@ -1,0 +1,67 @@
+NAME:- NITESH B. MEHAR 
+BATCH :- SEP2
+DOMAIN :- SOFTEWARE TESTER
+
+
+
+1). what is a build ?
+=>  The build is something which we make a some methods. 
+        
+2). which is the first type of testing once code is ready ?
+=> The first type of testing once code is  BBT (Black box testing ).
+
+3). what are the other name given to white box testing.
+=>  The white box testing is 5 other names,
+     the other name of white box testing is 
+    i). Unit testing
+    ii). glass testing.
+    iii). Transparent testing 
+     iv). open testing 
+     v).   closed testing
+
+4). difference between WBT and BBT 
+=> The WBT means white box testing .
+     it is type of testing . 
+    it is coder interface related testing . 
+    it is access software like vs code .
+   The BBT means black box testing . 
+     it is also the type of testing.
+   it is User interface related testing . 
+   it is access on web page and internet connecting be must.
+
+5). what are the  type of black box testing.
+=>  The Black box testing is the type of testing.
+    Their are 4 types 
+     i). function testing 
+     ii). Integration testing 
+     iii). System testing 
+     iv). Acceptance testing 
+
+ 
+6). who prepare the requirement document.
+=>  The prepare the requirement document is function testing.
+
+7). what is function testing and its type
+=>  It is type of BBT . It is user interface testing .
+     there are 5 types 
+     i). over testing 
+     ii). under testing
+     iii). optimise approach
+      iv). positive testing 
+       v). negative testing.
+     
+ 
+8). difference between over testing and under testing and optimise approach.
+=>  The over testing is the type of function testing . It is repeated process in the methods , it's not performs practically.
+    The under testing is also the type of function testing . it is very least process in the methods , it's avoided .
+    The optimise approach is the type of function testing . It is carefully 
+     
+9). explain in brief what is software testing.
+=>   Software testing is a process in software development,
+   that involves evaluating a application to ensure it functions correctly, 
+    specified requirements, and is free of defects or not.
+
+
+10). what are the career paths of a software tester with tools used ++. 
+=>  The career path of a software tester is the includes specialized roles like Automation Engineer or Performance Tester, 
+    leadership positions such as Test Manager or QA Architect (OA), Software Developer
